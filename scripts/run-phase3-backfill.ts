@@ -9,7 +9,7 @@
  *      body_excerpts land in the search index. Chunked.
  *   3. Reembed Vectorize using the longer body_excerpts. Chunked.
  *
- * All three loops drive admin endpoints on api.rewind.rest using the
+ * All three loops drive admin endpoints on rewind.dinakartumu.com using the
  * REWIND_ADMIN_KEY from .dev.vars. Each call emits a one-line progress
  * report so the run is auditable from the terminal.
  *
@@ -20,7 +20,7 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { Agent, setGlobalDispatcher } from 'undici';
 
-const API = 'https://api.rewind.rest';
+const API = 'https://rewind.dinakartumu.com';
 
 // Default undici headersTimeout is 300s; chunks late in the FTS reindex
 // have run ~290s already, leaving no margin. Bump to 10 min so we don't

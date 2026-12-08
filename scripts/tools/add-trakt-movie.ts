@@ -6,7 +6,7 @@
  *
  * Prerequisites:
  *   1. .dev.vars contains REWIND_ADMIN_KEY
- *   2. Worker is deployed (uses api.rewind.rest)
+ *   2. Worker is deployed (uses rewind.dinakartumu.com)
  *
  * Usage:
  *   npx tsx scripts/add-trakt-movie.ts "The Matrix" --format uhd_bluray
@@ -32,7 +32,7 @@ for (const line of envFile.split('\n')) {
   if (key && rest.length) env[key.trim()] = rest.join('=').trim();
 }
 
-const API_BASE = 'https://api.rewind.rest/v1';
+const API_BASE = 'https://rewind.dinakartumu.com/v1';
 const ADMIN_KEY = env.REWIND_ADMIN_KEY;
 
 if (!ADMIN_KEY) {

@@ -13,7 +13,7 @@
 set -euo pipefail
 
 API_KEY="rw_admin_4a70c8d41d5f0688e1a26d07b8425bbf"
-API_BASE="https://api.rewind.rest"
+API_BASE="https://rewind.dinakartumu.com"
 DB_NAME="rewind-db"
 SKIPS_FILE="scripts/backfills/backfill-album-skips.csv"
 

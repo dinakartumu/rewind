@@ -5,7 +5,7 @@
 set -euo pipefail
 
 API_KEY=$(grep REWIND_ADMIN_KEY .dev.vars | cut -d= -f2)
-URL="https://api.rewind.rest/v1/listening/admin/listening/backfill-images"
+URL="https://rewind.dinakartumu.com/v1/listening/admin/listening/backfill-images"
 LOG="scripts/backfills/backfill-albums.log"
 BATCH=0
 TOTAL_SUCCEEDED=0
