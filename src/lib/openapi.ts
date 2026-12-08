@@ -58,15 +58,15 @@ The activity feed uses cursor-based pagination instead.
 
 \`\`\`bash
 # Check the API is up
-curl https://api.rewind.rest/v1/health
+curl https://rewind.dinakartumu.com/v1/health
 
 # Fetch recent scrobbles (requires read key)
 curl -H "Authorization: Bearer rw_live_..." \\
-  https://api.rewind.rest/v1/listening/recent
+  https://rewind.dinakartumu.com/v1/listening/recent
 
 # Fetch running stats
 curl -H "Authorization: Bearer rw_live_..." \\
-  https://api.rewind.rest/v1/running/stats
+  https://rewind.dinakartumu.com/v1/running/stats
 \`\`\`
 
 ## Errors
@@ -84,7 +84,7 @@ Common status codes: 400 (bad request), 401 (unauthorized), 404 (not found), 500
   },
   servers: [
     {
-      url: 'https://api.rewind.rest',
+      url: 'https://rewind.dinakartumu.com',
       description: 'Production',
     },
   ],

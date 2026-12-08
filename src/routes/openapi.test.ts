@@ -25,7 +25,7 @@ describe('OpenAPI spec endpoint', () => {
       // Servers
       expect(spec.servers).toBeInstanceOf(Array);
       expect(spec.servers.length).toBeGreaterThan(0);
-      expect(spec.servers[0].url).toContain('rewind.rest');
+      expect(spec.servers[0].url).toBe('https://rewind.dinakartumu.com');
 
       // Security scheme
       expect(spec.components?.securitySchemes?.bearerAuth).toBeDefined();

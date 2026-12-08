@@ -301,7 +301,7 @@ const recentRoute = createRoute({
                   duration_min: 103,
                   rating: 'PG-13',
                   image: {
-                    url: 'https://cdn.rewind.rest/cdn-cgi/image/width=240,height=360,fit=cover,format=auto,quality=85/watching/movies/15/original.jpg?v=1',
+                    url: 'https://cdn.dinakartumu.com/cdn-cgi/image/width=240,height=360,fit=cover,format=auto,quality=85/watching/movies/15/original.jpg?v=1',
                     thumbhash: 'YRcKDQKadZh4d3Z4d3aHeAeAh4B3',
                     dominant_color: '#2a2a2a',
                     accent_color: '#c8a882',
@@ -370,7 +370,7 @@ const moviesListRoute = createRoute({
                 duration_min: 103,
                 rating: 'PG-13',
                 image: {
-                  url: 'https://cdn.rewind.rest/cdn-cgi/image/width=240,height=360,fit=cover,format=auto,quality=85/watching/movies/15/original.jpg?v=1',
+                  url: 'https://cdn.dinakartumu.com/cdn-cgi/image/width=240,height=360,fit=cover,format=auto,quality=85/watching/movies/15/original.jpg?v=1',
                   thumbhash: 'YRcKDQKadZh4d3Z4d3aHeAeAh4B3',
                   dominant_color: '#2a2a2a',
                   accent_color: '#c8a882',
@@ -437,7 +437,7 @@ const movieDetailRoute = createRoute({
             duration_min: 103,
             rating: 'PG-13',
             image: {
-              url: 'https://cdn.rewind.rest/cdn-cgi/image/width=342,height=513,fit=cover,format=auto,quality=85/watching/movies/15/original.jpg?v=1',
+              url: 'https://cdn.dinakartumu.com/cdn-cgi/image/width=342,height=513,fit=cover,format=auto,quality=85/watching/movies/15/original.jpg?v=1',
               thumbhash: 'YRcKDQKadZh4d3Z4d3aHeAeAh4B3',
               dominant_color: '#2a2a2a',
               accent_color: '#c8a882',
@@ -788,7 +788,7 @@ const showsListRoute = createRoute({
                 content_rating: 'TV-MA',
                 summary: 'The story of Easy Company during WWII.',
                 image: {
-                  url: 'https://cdn.rewind.rest/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/watching/shows/1/original.jpg?v=1',
+                  url: 'https://cdn.dinakartumu.com/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/watching/shows/1/original.jpg?v=1',
                   thumbhash: 'YRcKDQKadZh4d3Z4d3aHeAeAh4B3',
                   dominant_color: '#2a2a2a',
                   accent_color: '#c8a882',
@@ -859,7 +859,7 @@ const showDetailRoute = createRoute({
             content_rating: 'TV-MA',
             summary: 'The story of Easy Company during WWII.',
             image: {
-              url: 'https://cdn.rewind.rest/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/watching/shows/1/original.jpg?v=1',
+              url: 'https://cdn.dinakartumu.com/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/watching/shows/1/original.jpg?v=1',
               thumbhash: 'YRcKDQKadZh4d3Z4d3aHeAeAh4B3',
               dominant_color: '#2a2a2a',
               accent_color: '#c8a882',
