@@ -1336,7 +1336,7 @@ async function main() {
     '  1. Trigger a listening sync to update search index and activity feed:'
   );
   console.log(
-    '     curl -X POST -H "Authorization: Bearer $API_KEY" https://api.rewind.rest/v1/admin/sync/listening'
+    '     curl -X POST -H "Authorization: Bearer $API_KEY" https://rewind.dinakartumu.com/v1/admin/sync/listening'
   );
   console.log(
     '  2. If Apple Music-only artists need indexing, run search backfill:'

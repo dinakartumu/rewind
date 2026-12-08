@@ -24,7 +24,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import * as crypto from 'node:crypto';
 
-const REWIND_API = 'https://api.rewind.rest';
+const REWIND_API = 'https://rewind.dinakartumu.com';
 const RATE_LIMIT_MS = 250;
 
 // ─── env + cloudflare token ────────────────────────────────────────

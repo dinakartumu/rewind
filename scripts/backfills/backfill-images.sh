@@ -16,9 +16,9 @@ API_KEY=$(grep REWIND_ADMIN_KEY .dev.vars | cut -d= -f2)
 
 # Collecting is mounted at / while listening/watching are mounted at /<domain>
 if [ "$DOMAIN" = "collecting" ]; then
-  URL="https://api.rewind.rest/v1/admin/collecting/backfill-images"
+  URL="https://rewind.dinakartumu.com/v1/admin/collecting/backfill-images"
 else
-  URL="https://api.rewind.rest/v1/${DOMAIN}/admin/${DOMAIN}/backfill-images"
+  URL="https://rewind.dinakartumu.com/v1/${DOMAIN}/admin/${DOMAIN}/backfill-images"
 fi
 LOG="scripts/backfills/backfill-${DOMAIN}.log"
 BATCH=0

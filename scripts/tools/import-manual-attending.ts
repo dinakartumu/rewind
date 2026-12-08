@@ -21,7 +21,7 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const LOCAL_BASE = 'http://localhost:8787';
-const REMOTE_BASE = 'https://api.rewind.rest';
+const REMOTE_BASE = 'https://rewind.dinakartumu.com';
 
 interface ImportResponse {
   status: 'completed';

@@ -53,7 +53,7 @@ import * as crypto from 'node:crypto';
 const CF_ACCOUNT_ID = '46bcea726724fbab7d60f236f151f3d3';
 const CF_DATABASE_ID = '35a4edf8-0d4f-4cbe-9a6e-6f1525716774';
 const D1_API_URL = `https://api.cloudflare.com/client/v4/accounts/${CF_ACCOUNT_ID}/d1/database/${CF_DATABASE_ID}/query`;
-const REWIND_API = 'https://api.rewind.rest';
+const REWIND_API = 'https://rewind.dinakartumu.com';
 
 // Halved from the original conservative pacing. Production live sync
 // uses RATE_LIMIT_MS=200 (src/services/instapaper/client.ts) without
