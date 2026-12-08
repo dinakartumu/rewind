@@ -26,6 +26,8 @@ describe('OpenAPI spec endpoint', () => {
       expect(spec.servers).toBeInstanceOf(Array);
       expect(spec.servers.length).toBeGreaterThan(0);
       expect(spec.servers[0].url).toBe('https://rewind.dinakartumu.com');
+      // No upstream instance hosts anywhere in the spec
+      expect(JSON.stringify(spec)).not.toMatch(/(api|cdn|mcp)\.rewind\.rest/);
 
       // Security scheme
       expect(spec.components?.securitySchemes?.bearerAuth).toBeDefined();
