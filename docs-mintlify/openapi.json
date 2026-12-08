@@ -3,14 +3,14 @@
   "info": {
     "title": "Rewind API",
     "version": "1.0.0",
-    "description": "Personal data aggregation API. Syncs and serves data from Last.fm, Apple Music, Strava, Plex, Letterboxd, Discogs, Trakt, Instapaper, Foursquare/Swarm, Google Calendar, and Gmail.\n\n## Domains\n\n| Domain | Source | Description |\n|--------|--------|-------------|\n| **Listening** | Last.fm, Apple Music | Scrobbles, top artists/albums/tracks, streaks, stats |\n| **Running** | Strava | Activities, splits, gear, personal records, year summaries |\n| **Watching** | Plex, Letterboxd | Movies, TV shows, watch history, ratings, reviews |\n| **Collecting** | Discogs, Trakt | Vinyl/CD collection, physical media, wantlist |\n| **Reading** | Instapaper | Articles, highlights, reading progress, word count |\n| **Places** | Foursquare/Swarm | Check-ins, venues, categories, cities |\n| **Coding** | WakaTime, RescueTime, GitHub | Coding time, languages, projects, commits, PRs, issues, screen time |\n| **Attending** | Google Calendar, Gmail | Live events, tickets, sports games, concerts, venues |\n\n## Authentication\n\nAll endpoints require a Bearer token. There are two key types:\n\n- **Read keys** (`rw_live_...`) — access all GET endpoints\n- **Admin keys** (`rw_admin_...`) — access all endpoints including sync triggers and data management\n\nPass your key in the Authorization header: `Authorization: Bearer rw_live_...`\n\n## Pagination\n\nList endpoints return paginated responses:\n\n```json\n{\n  \"data\": [...],\n  \"pagination\": { \"page\": 1, \"limit\": 20, \"total\": 150, \"total_pages\": 8 }\n}\n```\n\nThe activity feed uses cursor-based pagination instead.\n\n## Quick Start\n\n```bash\n# Check the API is up\ncurl https://api.rewind.rest/v1/health\n\n# Fetch recent scrobbles (requires read key)\ncurl -H \"Authorization: Bearer rw_live_...\" \\\n  https://api.rewind.rest/v1/listening/recent\n\n# Fetch running stats\ncurl -H \"Authorization: Bearer rw_live_...\" \\\n  https://api.rewind.rest/v1/running/stats\n```\n\n## Errors\n\nAll errors follow the same envelope:\n\n```json\n{ \"error\": \"Not found\", \"status\": 404 }\n```\n\nCommon status codes: 400 (bad request), 401 (unauthorized), 404 (not found), 500 (server error).",
+    "description": "Personal data aggregation API. Syncs and serves data from Last.fm, Apple Music, Strava, Plex, Letterboxd, Discogs, Trakt, Instapaper, Foursquare/Swarm, Google Calendar, and Gmail.\n\n## Domains\n\n| Domain | Source | Description |\n|--------|--------|-------------|\n| **Listening** | Last.fm, Apple Music | Scrobbles, top artists/albums/tracks, streaks, stats |\n| **Running** | Strava | Activities, splits, gear, personal records, year summaries |\n| **Watching** | Plex, Letterboxd | Movies, TV shows, watch history, ratings, reviews |\n| **Collecting** | Discogs, Trakt | Vinyl/CD collection, physical media, wantlist |\n| **Reading** | Instapaper | Articles, highlights, reading progress, word count |\n| **Places** | Foursquare/Swarm | Check-ins, venues, categories, cities |\n| **Coding** | WakaTime, RescueTime, GitHub | Coding time, languages, projects, commits, PRs, issues, screen time |\n| **Attending** | Google Calendar, Gmail | Live events, tickets, sports games, concerts, venues |\n\n## Authentication\n\nAll endpoints require a Bearer token. There are two key types:\n\n- **Read keys** (`rw_live_...`) — access all GET endpoints\n- **Admin keys** (`rw_admin_...`) — access all endpoints including sync triggers and data management\n\nPass your key in the Authorization header: `Authorization: Bearer rw_live_...`\n\n## Pagination\n\nList endpoints return paginated responses:\n\n```json\n{\n  \"data\": [...],\n  \"pagination\": { \"page\": 1, \"limit\": 20, \"total\": 150, \"total_pages\": 8 }\n}\n```\n\nThe activity feed uses cursor-based pagination instead.\n\n## Quick Start\n\n```bash\n# Check the API is up\ncurl https://rewind.dinakartumu.com/v1/health\n\n# Fetch recent scrobbles (requires read key)\ncurl -H \"Authorization: Bearer rw_live_...\" \\\n  https://rewind.dinakartumu.com/v1/listening/recent\n\n# Fetch running stats\ncurl -H \"Authorization: Bearer rw_live_...\" \\\n  https://rewind.dinakartumu.com/v1/running/stats\n```\n\n## Errors\n\nAll errors follow the same envelope:\n\n```json\n{ \"error\": \"Not found\", \"status\": 404 }\n```\n\nCommon status codes: 400 (bad request), 401 (unauthorized), 404 (not found), 500 (server error).",
     "contact": {
       "url": "https://github.com/pdugan20/rewind"
     }
   },
   "servers": [
     {
-      "url": "https://api.rewind.rest",
+      "url": "https://rewind.dinakartumu.com",
       "description": "Production"
     }
   ],
@@ -263,7 +263,7 @@
           "url": {
             "type": "string",
             "format": "uri",
-            "example": "https://cdn.rewind.rest/..."
+            "example": "https://cdn.dinakartumu.com/..."
           },
           "thumbhash": {
             "type": [
@@ -2419,7 +2419,7 @@
                       "id": 254,
                       "name": "Short n' Sweet",
                       "image": {
-                        "url": "https://cdn.rewind.rest/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/listening/albums/254/original.jpg?v=1",
+                        "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/listening/albums/254/original.jpg?v=1",
                         "thumbhash": "HBkKHQi694WIeIiAh3Z3d2eAd4B3",
                         "dominant_color": "#5c4a6d",
                         "accent_color": "#c4a8d4"
@@ -2635,7 +2635,7 @@
                         "id": 20,
                         "name": "GUTS",
                         "image": {
-                          "url": "https://cdn.rewind.rest/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/listening/albums/20/original.jpg?v=1",
+                          "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/listening/albums/20/original.jpg?v=1",
                           "thumbhash": "HBkKHQi694WIeIiAh3Z3d2eAd4B3",
                           "dominant_color": "#5c4a6d",
                           "accent_color": "#c4a8d4"
@@ -2902,7 +2902,7 @@
                       "playcount": 4011,
                       "genre": "Hip-Hop",
                       "image": {
-                        "url": "https://cdn.rewind.rest/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/listening/artists/130/original.jpg?v=1",
+                        "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/listening/artists/130/original.jpg?v=1",
                         "thumbhash": "GggGBwDN+CSBp7VXcmVmlyZ2BgAAAAAA",
                         "dominant_color": "#191919",
                         "accent_color": "#7e7e7e"
@@ -3225,7 +3225,7 @@
                       "detail": "Nirvana",
                       "playcount": 428,
                       "image": {
-                        "url": "https://cdn.rewind.rest/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/listening/albums/300/original.jpg?v=1",
+                        "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/listening/albums/300/original.jpg?v=1",
                         "thumbhash": "HBkKHQi694WIeIiAh3Z3d2eAd4B3",
                         "dominant_color": "#5c4a6d",
                         "accent_color": "#c4a8d4"
@@ -3916,7 +3916,7 @@
                         "id": 20,
                         "name": "GUTS",
                         "image": {
-                          "url": "https://cdn.rewind.rest/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/listening/albums/20/original.jpg?v=1",
+                          "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/listening/albums/20/original.jpg?v=1",
                           "thumbhash": "HBkKHQi694WIeIiAh3Z3d2eAd4B3",
                           "dominant_color": "#5c4a6d",
                           "accent_color": "#c4a8d4"
@@ -4089,7 +4089,7 @@
                       "url": "https://www.last.fm/music/Beastie+Boys",
                       "apple_music_url": null,
                       "image": {
-                        "url": "https://cdn.rewind.rest/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/listening/artists/130/original.jpg?v=1",
+                        "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/listening/artists/130/original.jpg?v=1",
                         "thumbhash": "GggGBwDN+CSBp7VXcmVmlyZ2BgAAAAAA",
                         "dominant_color": "#191919",
                         "accent_color": "#7e7e7e"
@@ -4673,7 +4673,7 @@
                   "bio_content": null,
                   "bio_synced_at": "2026-04-12T20:11:00.000Z",
                   "image": {
-                    "url": "https://cdn.rewind.rest/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/listening/artists/189/original.jpg?v=1",
+                    "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/listening/artists/189/original.jpg?v=1",
                     "thumbhash": "GggGBwDN+CSBp7VXcmVmlyZ2BgAAAAAA",
                     "dominant_color": "#191919",
                     "accent_color": "#7e7e7e"
@@ -4893,7 +4893,7 @@
                   "url": "https://www.last.fm/music/Olivia+Rodrigo/GUTS",
                   "apple_music_url": null,
                   "image": {
-                    "url": "https://cdn.rewind.rest/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/listening/albums/20/original.jpg?v=1",
+                    "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/listening/albums/20/original.jpg?v=1",
                     "thumbhash": "HBkKHQi694WIeIiAh3Z3d2eAd4B3",
                     "dominant_color": "#5c4a6d",
                     "accent_color": "#c4a8d4"
@@ -9624,7 +9624,7 @@
                         "duration_min": 103,
                         "rating": "PG-13",
                         "image": {
-                          "url": "https://cdn.rewind.rest/cdn-cgi/image/width=240,height=360,fit=cover,format=auto,quality=85/watching/movies/15/original.jpg?v=1",
+                          "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=240,height=360,fit=cover,format=auto,quality=85/watching/movies/15/original.jpg?v=1",
                           "thumbhash": "YRcKDQKadZh4d3Z4d3aHeAeAh4B3",
                           "dominant_color": "#2a2a2a",
                           "accent_color": "#c8a882"
@@ -9874,7 +9874,7 @@
                       "duration_min": 103,
                       "rating": "PG-13",
                       "image": {
-                        "url": "https://cdn.rewind.rest/cdn-cgi/image/width=240,height=360,fit=cover,format=auto,quality=85/watching/movies/15/original.jpg?v=1",
+                        "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=240,height=360,fit=cover,format=auto,quality=85/watching/movies/15/original.jpg?v=1",
                         "thumbhash": "YRcKDQKadZh4d3Z4d3aHeAeAh4B3",
                         "dominant_color": "#2a2a2a",
                         "accent_color": "#c8a882"
@@ -10123,7 +10123,7 @@
                   "duration_min": 103,
                   "rating": "PG-13",
                   "image": {
-                    "url": "https://cdn.rewind.rest/cdn-cgi/image/width=342,height=513,fit=cover,format=auto,quality=85/watching/movies/15/original.jpg?v=1",
+                    "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=342,height=513,fit=cover,format=auto,quality=85/watching/movies/15/original.jpg?v=1",
                     "thumbhash": "YRcKDQKadZh4d3Z4d3aHeAeAh4B3",
                     "dominant_color": "#2a2a2a",
                     "accent_color": "#c8a882"
@@ -11171,7 +11171,7 @@
                       "content_rating": "TV-MA",
                       "summary": "The story of Easy Company during WWII.",
                       "image": {
-                        "url": "https://cdn.rewind.rest/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/watching/shows/1/original.jpg?v=1",
+                        "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/watching/shows/1/original.jpg?v=1",
                         "thumbhash": "YRcKDQKadZh4d3Z4d3aHeAeAh4B3",
                         "dominant_color": "#2a2a2a",
                         "accent_color": "#c8a882"
@@ -11383,7 +11383,7 @@
                   "content_rating": "TV-MA",
                   "summary": "The story of Easy Company during WWII.",
                   "image": {
-                    "url": "https://cdn.rewind.rest/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/watching/shows/1/original.jpg?v=1",
+                    "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/watching/shows/1/original.jpg?v=1",
                     "thumbhash": "YRcKDQKadZh4d3Z4d3aHeAeAh4B3",
                     "dominant_color": "#2a2a2a",
                     "accent_color": "#c8a882"
@@ -13607,7 +13607,7 @@
                         "Rock & Roll"
                       ],
                       "image": {
-                        "url": "https://cdn.rewind.rest/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/collecting/releases/6872464/original.jpg?v=1",
+                        "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/collecting/releases/6872464/original.jpg?v=1",
                         "thumbhash": "GncKRwaU9niFd3dShlaJSFeJlYCYhGYA",
                         "dominant_color": "#222229",
                         "accent_color": "#9b31ed"
@@ -13992,7 +13992,7 @@
                         "Grunge"
                       ],
                       "image": {
-                        "url": "https://cdn.rewind.rest/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/collecting/releases/6872464/original.jpg?v=1",
+                        "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/collecting/releases/6872464/original.jpg?v=1",
                         "thumbhash": "GncKRwaU9niFd3dShlaJSFeJlYCYhGYA",
                         "dominant_color": "#222229",
                         "accent_color": "#9b31ed"
@@ -14201,7 +14201,7 @@
                     "Grunge"
                   ],
                   "image": {
-                    "url": "https://cdn.rewind.rest/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/collecting/releases/6872464/original.jpg?v=1",
+                    "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/collecting/releases/6872464/original.jpg?v=1",
                     "thumbhash": "GncKRwaU9niFd3dShlaJSFeJlYCYhGYA",
                     "dominant_color": "#222229",
                     "accent_color": "#9b31ed"
@@ -15453,7 +15453,7 @@
                       "tmdb_id": 361743,
                       "imdb_id": "tt1745960",
                       "image": {
-                        "url": "https://cdn.rewind.rest/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/collecting/media/1/original.jpg?v=1",
+                        "url": "https://cdn.dinakartumu.com/cdn-cgi/image/width=300,height=300,fit=cover,format=auto,quality=85/collecting/media/1/original.jpg?v=1",
                         "thumbhash": "YRcKDQKadZh4d3Z4d3aHeAeAh4B3",
                         "dominant_color": "#2a2a2a",
                         "accent_color": "#c8a882"
@@ -21839,7 +21839,7 @@
                                 "properties": {
                                   "cdn_url": {
                                     "type": "string",
-                                    "example": "https://cdn.rewind.rest/.../players/silo/123"
+                                    "example": "https://cdn.dinakartumu.com/.../players/silo/123"
                                   },
                                   "thumbhash": {
                                     "type": [
@@ -21877,7 +21877,7 @@
                                 "properties": {
                                   "cdn_url": {
                                     "type": "string",
-                                    "example": "https://cdn.rewind.rest/.../players/silo/123"
+                                    "example": "https://cdn.dinakartumu.com/.../players/silo/123"
                                   },
                                   "thumbhash": {
                                     "type": [
@@ -22790,7 +22790,7 @@
                             "properties": {
                               "cdn_url": {
                                 "type": "string",
-                                "example": "https://cdn.rewind.rest/.../players/silo/123"
+                                "example": "https://cdn.dinakartumu.com/.../players/silo/123"
                               },
                               "thumbhash": {
                                 "type": [
@@ -22828,7 +22828,7 @@
                             "properties": {
                               "cdn_url": {
                                 "type": "string",
-                                "example": "https://cdn.rewind.rest/.../players/silo/123"
+                                "example": "https://cdn.dinakartumu.com/.../players/silo/123"
                               },
                               "thumbhash": {
                                 "type": [
@@ -23085,7 +23085,7 @@
                       "properties": {
                         "cdn_url": {
                           "type": "string",
-                          "example": "https://cdn.rewind.rest/.../players/silo/123"
+                          "example": "https://cdn.dinakartumu.com/.../players/silo/123"
                         },
                         "thumbhash": {
                           "type": [
@@ -23123,7 +23123,7 @@
                       "properties": {
                         "cdn_url": {
                           "type": "string",
-                          "example": "https://cdn.rewind.rest/.../players/silo/123"
+                          "example": "https://cdn.dinakartumu.com/.../players/silo/123"
                         },
                         "thumbhash": {
                           "type": [

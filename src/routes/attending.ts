@@ -198,7 +198,7 @@ const AttendedEventSchema = z.object({
 const PlayerPhotoSchema = z.object({
   cdn_url: z
     .string()
-    .openapi({ example: 'https://cdn.rewind.rest/.../players/silo/123' }),
+    .openapi({ example: 'https://cdn.dinakartumu.com/.../players/silo/123' }),
   thumbhash: z.string().nullable(),
   dominant_color: z.string().nullable().openapi({ example: '#1a3a6c' }),
   accent_color: z.string().nullable().openapi({ example: '#c4ced4' }),

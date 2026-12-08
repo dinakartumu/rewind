@@ -42,7 +42,10 @@ export const PaginationMeta = z
 
 export const ImageAttachment = z
   .object({
-    url: z.string().url().openapi({ example: 'https://cdn.rewind.rest/...' }),
+    url: z
+      .string()
+      .url()
+      .openapi({ example: 'https://cdn.dinakartumu.com/...' }),
     thumbhash: z.string().nullable().openapi({ example: 'YJqGPQw7d4...' }),
     dominant_color: z.string().nullable().openapi({ example: '#1a1a2e' }),
     accent_color: z.string().nullable().openapi({ example: '#e94560' }),
