@@ -126,9 +126,6 @@ export function renderConsentPage(options: {
     <a href="${escapeHtml(options.gitHubAuthorizeUrl)}" class="github-btn">
       Sign in with GitHub
     </a>
-    <p class="footer">
-      <a href="https://rewind.rest/privacy">Privacy Policy</a>
-    </p>
   </div>
 </body>
 </html>`;

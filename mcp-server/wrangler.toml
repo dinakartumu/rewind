@@ -30,6 +30,6 @@ REWIND_API_URL = "https://rewind.dinakartumu.com"
 # USER_ALLOWLIST = '{"YOUR_GITHUB_USER_ID": 1}'
 
 # Secrets (set via `npx wrangler secret put <NAME>`):
-# - REWIND_API_KEY: Static API key for server-to-server calls to api.rewind.rest
+# - REWIND_API_KEY: Static API key for server-to-server calls to rewind.dinakartumu.com
 # - GITHUB_CLIENT_ID: GitHub OAuth App client ID
 # - GITHUB_CLIENT_SECRET: GitHub OAuth App client secret

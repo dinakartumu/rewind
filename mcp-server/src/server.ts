@@ -76,17 +76,12 @@ export function createServer(
       name: 'rewind',
       title: 'Rewind',
       version: '0.5.0',
-      websiteUrl: 'https://rewind.rest',
+      websiteUrl: 'https://dinakar-rewind.docs.pageloop.app',
       icons: [
         {
-          src: 'https://rewind.rest/favicon.svg',
+          src: 'https://mcp.dinakartumu.com/favicon.svg',
           mimeType: 'image/svg+xml',
           sizes: ['any'],
-        },
-        {
-          src: 'https://rewind.rest/apple-touch-icon.png',
-          mimeType: 'image/png',
-          sizes: ['180x180'],
         },
       ],
     },

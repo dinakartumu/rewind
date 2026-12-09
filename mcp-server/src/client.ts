@@ -1,5 +1,5 @@
 /**
- * HTTP client for the Rewind API (api.rewind.rest).
+ * HTTP client for the Rewind API (rewind.dinakartumu.com).
  * All logging goes to stderr -- stdout is reserved for MCP stdio transport.
  */
 
@@ -157,7 +157,7 @@ export class RewindApiError extends Error {
  */
 export function createClientFromEnv(): RewindClient {
   const apiKey = process.env.REWIND_API_KEY;
-  const apiUrl = process.env.REWIND_API_URL ?? 'https://api.rewind.rest';
+  const apiUrl = process.env.REWIND_API_URL ?? 'https://rewind.dinakartumu.com';
 
   if (!apiKey) {
     throw new Error(

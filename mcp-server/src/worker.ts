@@ -1,6 +1,6 @@
 /**
  * Cloudflare Worker entry point for remote MCP access (Claude iOS, claude.ai).
- * Deployed at mcp.rewind.rest.
+ * Deployed at mcp.dinakartumu.com.
  *
  * Uses @cloudflare/workers-oauth-provider for OAuth 2.1 with GitHub as the
  * upstream identity provider. The OAuth layer is only for the remote transport;
@@ -16,6 +16,7 @@ import { RewindClient } from './client.js';
 import { createServer } from './server.js';
 import { renderConsentPage } from './consent.js';
 import { getGitHubAuthorizeUrl, exchangeGitHubCode } from './github-auth.js';
+import { FAVICON_SVG } from './favicon.js';
 
 interface Env {
   OAUTH_KV: KVNamespace;
@@ -90,7 +91,7 @@ const mcpHandler: ExportedHandler<Env> = {
       return Response.json({ error: 'Unauthorized' }, { status: 401 });
     }
 
-    const apiUrl = env.REWIND_API_URL || 'https://api.rewind.rest';
+    const apiUrl = env.REWIND_API_URL || 'https://rewind.dinakartumu.com';
     const client = new RewindClient(apiUrl, props.rewindApiKey);
     const server = createServer(client, { mapboxToken: env.MAPBOX_TOKEN });
 
@@ -131,6 +132,15 @@ const defaultHandler: ExportedHandler<Env> = {
             'Authorization, Content-Type',
           'Access-Control-Max-Age': '86400',
           Vary: 'Origin',
+        },
+      });
+    }
+
+    if (url.pathname === '/favicon.svg') {
+      return new Response(FAVICON_SVG, {
+        headers: {
+          'Content-Type': 'image/svg+xml',
+          'Cache-Control': 'public, max-age=86400',
         },
       });
     }
@@ -270,7 +280,7 @@ const defaultHandler: ExportedHandler<Env> = {
     }
 
     return Response.json(
-      { error: 'Not found', docs: 'https://docs.rewind.rest' },
+      { error: 'Not found', docs: 'https://dinakar-rewind.docs.pageloop.app' },
       { status: 404 }
     );
   },

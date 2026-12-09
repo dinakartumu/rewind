@@ -2,12 +2,12 @@
 
 [![CI](https://github.com/pdugan20/rewind/actions/workflows/mcp-server.yml/badge.svg)](https://github.com/pdugan20/rewind/actions/workflows/mcp-server.yml)
 [![npm version](https://img.shields.io/npm/v/rewind-mcp-server?logo=npm)](https://www.npmjs.com/package/rewind-mcp-server)
-[![docs](https://img.shields.io/badge/docs-docs.rewind.rest-blue)](https://docs.rewind.rest/mcp-server)
+[![docs](https://img.shields.io/badge/docs-Rewind-blue)](https://dinakar-rewind.docs.pageloop.app/mcp/overview)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?logo=opensourceinitiative&logoColor=white)](https://opensource.org/licenses/MIT)
 
-MCP server for the [Rewind](https://rewind.rest) personal data API. Gives AI assistants access to your listening, running, watching, collecting, reading, places, and event-attendance data.
+MCP server for the [Rewind](https://dinakar-rewind.docs.pageloop.app) personal data API. Gives AI assistants access to your listening, running, watching, collecting, reading, places, and event-attendance data.
 
-Full reference: [docs.rewind.rest/mcp-server](https://docs.rewind.rest/mcp-server).
+Full reference: [Rewind docs](https://dinakar-rewind.docs.pageloop.app/mcp/overview).
 
 ## Setup
 
@@ -33,7 +33,7 @@ Add to your MCP client config (Claude Desktop, ChatGPT, Gemini, etc.):
 
 Add as a remote integration in your client's settings:
 
-- **URL**: `https://mcp.rewind.rest/mcp`
+- **URL**: `https://mcp.dinakartumu.com/mcp`
 - **Authorization**: `Bearer rw_live_your_key_here`
 
 <details>
@@ -45,7 +45,7 @@ claude mcp add rewind -- npx -y rewind-mcp-server
 
 </details>
 
-Requires a [Rewind API key](https://docs.rewind.rest/authentication). `REWIND_API_URL` defaults to `https://api.rewind.rest`.
+Requires a [Rewind API key](https://dinakar-rewind.docs.pageloop.app/authentication). Set `REWIND_API_URL` to `https://rewind.dinakartumu.com`.
 
 ## Tools
 
@@ -77,18 +77,17 @@ On clients that support [MCP Apps](https://blog.modelcontextprotocol.io/posts/20
 
 ## Prompts
 
-Slash-command prompts that orchestrate multiple tools: `weekly-summary`, `year-in-review`, `compare-periods`, `letterboxd-review-draft`, `training-report`, `film-diet`, `find-article`. See the [docs](https://docs.rewind.rest/mcp-server) for argument shapes.
+Slash-command prompts that orchestrate multiple tools: `weekly-summary`, `year-in-review`, `compare-periods`, `letterboxd-review-draft`, `training-report`, `film-diet`, `find-article`. See the [docs](https://dinakar-rewind.docs.pageloop.app/mcp/overview) for argument shapes.
 
 ## Authentication
 
 Desktop apps use the `REWIND_API_KEY` env var passed to the server process; the server uses it as a Bearer token to the Rewind API.
 
-Mobile and web clients connect to `mcp.rewind.rest` and authenticate via OAuth 2.1 with GitHub as the identity provider (1h access tokens, 90d refresh, PKCE S256).
+Mobile and web clients connect to `mcp.dinakartumu.com` and authenticate via OAuth 2.1 with GitHub as the identity provider (1h access tokens, 90d refresh, PKCE S256).
 
 The server is **read-only**. No write or admin operations are exposed.
 
 ## Privacy and support
 
-- [Privacy policy](https://rewind.rest/privacy)
-- [Documentation](https://docs.rewind.rest/mcp-server)
+- [Documentation](https://dinakar-rewind.docs.pageloop.app/mcp/overview)
 - [Report an issue](https://github.com/pdugan20/rewind/issues)
