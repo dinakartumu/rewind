@@ -100,8 +100,8 @@ export async function imageBlock(
  * are converted to transform URLs, and existing transform options are
  * replaced while the source asset path and image version are preserved.
  *
- * Input:  https://cdn.rewind.rest/cdn-cgi/image/width=240,height=360,fit=cover,format=auto,quality=85/watching/movies/707/original.jpg?v=1
- * Output: https://cdn.rewind.rest/cdn-cgi/image/width=150,height=150,fit=cover,format=auto,quality=85/watching/movies/707/original.jpg?v=1
+ * Input:  https://cdn.dinakartumu.com/cdn-cgi/image/width=240,height=360,fit=cover,format=auto,quality=85/watching/movies/707/original.jpg?v=1
+ * Output: https://cdn.dinakartumu.com/cdn-cgi/image/width=150,height=150,fit=cover,format=auto,quality=85/watching/movies/707/original.jpg?v=1
  *
  * Returns the input unchanged if it is not a valid URL.
  *
@@ -303,7 +303,7 @@ export const includeImagesParam = {
 
 /**
  * Standard annotations for all Rewind tools. Read-only and closed-world:
- * every tool reads the user's own bounded archive via api.rewind.rest, never
+ * every tool reads the user's own bounded archive via rewind.dinakartumu.com, never
  * an unbounded external space at call time.
  */
 export const READ_ONLY_ANNOTATIONS = {
